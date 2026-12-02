@@ -1,6 +1,6 @@
-### OpenCL Riemann solver for computational fluid dynamics.
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+### OpenCL Riemann solver for computational fluid dynamics.
 
 A finite volume solver based on hyperbolic formalisms.
 
